@@ -8,6 +8,31 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.34.0] - 2026-11-29  ·  _Minor_
+**Ten New Ready Sites: Six One-Page Sites and Four Business Sites**
+
+### Added
+- Six new one-page sites: a wedding site with an RSVP form, a rooftop solar quote page with a savings estimate, a novel launch page, a freelance designer portfolio, a fundraising campaign with a spending table, and an AI product photo service.
+- Four new business sites with all their pages: a ski mountain hotel, an international construction contractor, a software company and a barber shop.
+- A new footer layout for companies with offices in several regions: a large line at the top and the offices listed row by row.
+- Opening photo focus: choose which side of a full-width opening photo stays in view on phones.
+- Eighteen new sample client logos.
+
+### Improved
+- On business and one-page sites every footer now lines up with the page sections instead of running to the screen edges.
+- Prices in the ready sites are written with the lira sign after the amount (1.290 ₺).
+- Contact form: the heading of the hours line can be changed (for example "Please reply by").
+- Team photos are cropped from the face, not from the middle of the picture.
+
+### Fixed
+- The dark header bar stays dark in dark mode, so the light logo can be read.
+- Countdown rings: a three-digit day count stays inside its ring, and centred alignment centres the whole block.
+- Project lists, date cards with a written date, month timelines with labels and before/after thumbnails on phones are laid out correctly.
+- Client logos added after the logo list was made no longer show as empty boxes.
+- A footer link without an address is shown as plain text, not as a dead link.
+
+---
+
 ## [3.33.2] - 2026-11-28  ·  _Patch_
 **Template Previews Show the Template's Own Brand**
 
