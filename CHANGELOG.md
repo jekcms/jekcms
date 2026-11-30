@@ -8,6 +8,18 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.35.0] - 2026-11-30  ·  _Minor_
+**The Contact Form Comes With Every Plan**
+
+### Added
+- The contact form and its inbox are part of every installation, the free plan included. The contact, quote and booking forms of the ready sites and the contact pages of the themes work on the free plan too.
+- When a ready site uses a section that needs a plugin that is turned off (the newsletter sign-up), the setup screen says so and offers a button to turn it on.
+
+### Improved
+- The contact form can no longer be turned off by mistake on the Plugins screen; it is marked as a core plugin.
+
+---
+
 ## [3.34.0] - 2026-11-29  ·  _Minor_
 **Ten New Ready Sites: Six One-Page Sites and Four Business Sites**
 
