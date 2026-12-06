@@ -8,6 +8,32 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.36.0] - 2026-12-06  ·  _Minor_
+**Ten New Business Sites**
+
+### Added
+- Ten new ready business sites, each with its own pages, photos, logo, header and footer: a thermal spa hotel, village guesthouses, a veterinary clinic, a car service workshop, a furniture workshop, an insurance agency, a jeweller, a print shop, a wedding planner and a coffee roaster.
+- Footer: a new dark background colour setting, so a dark footer can follow the site's own colours instead of the fixed near-black.
+- Business header: the label of the opening hours box can be changed.
+- Section design: a new image focus setting (centre, top, bottom, left, right) keeps faces and products in view when a photo is cropped.
+
+### Improved
+- Call-to-action bands take their dark background from the site's text colour, and the main button on dark sections and photos uses the site's accent colour.
+- Footers print the light logo in dark mode, and the store card button follows the accent colour.
+- Tall cards become a sideways strip on phones, columns take up to eight items, number rows show four items, and the featured card layout stays balanced with four items.
+- Serif card, step and FAQ designs use the site's heading font; light custom backgrounds turn dark in dark mode.
+- Caption slider on phones: the text and main button come first, the arrows sit in the caption box; a team strip with an odd number of people scrolls sideways on narrow screens; weekly opening hours keep each time range on one line; a four-person team roster shows its photos in a staggered two-by-two grid as tall as the name list.
+- Ready-made sections line up and space evenly; text over photos stays readable on any image, and forms and filters with many options look tidy on phones.
+
+### Fixed
+- The newspaper footer printed the copyright line twice and kept it Turkish on English pages.
+- A one-item schedule read "1 sessions" in English.
+- Avatar initials skip titles such as "Dr." in names.
+- The flip card no longer leaves an empty panel, and slide captions no longer cover the slider navigation.
+- Points on a full-width photo with labels stay on the same object at every screen width; on phones the heading sits above the uncropped photo.
+
+---
+
 ## [3.35.0] - 2026-11-30  ·  _Minor_
 **The Contact Form Comes With Every Plan**
 
