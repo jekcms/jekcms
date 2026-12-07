@@ -8,6 +8,31 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.37.0] - 2026-12-07  ·  _Minor_
+**Library Refresh: Headers, Footers, Sliders and Newer Sections**
+
+### Added
+- Header and menu: announcements that rotate in the top bar (with previous, pause and next), a floating round menu button, a side rail header, a newspaper-style masthead, a low header that sits at the bottom of the first screen, a search palette that opens with the keyboard, and menu panels with pictures.
+- Footer: columns that fold into accordions on phones, a footer that is revealed as the page scrolls away, an arched top edge, a quick quote form, a photo grid, a scrolling brand band, a shop trust row and a moving brand wordmark.
+- Opening slider: four new designs (arch, showcase, seam, panorama), two new transitions (stack and sink), and scheduled slides with a start date, an end date and an optional countdown. Expired slides hide themselves from visitors.
+- New section: Services, a list of services with starting prices in three designs (index, open rows, layers).
+- New designs for existing sections: checklist (brief with a side card, tracker with a counter), page header (strip, index), FAQ (topic cards, desk), steps (scroll), opening hours (card), call to action (actions, ribbon, product screen), notice (memo), features (ledger), values (ruled), team (single profile), testimonials (quilt, voice), badges (laurel, awards), timeline (work schedule chart), tabs (deck), carousel (rolodex), image carousel (tint), gallery (drift, and a lightbox that grows from the photo), before/after (steps) and timeline slider (scrub).
+- Price calculator: packages with add-ons. Comparison table: a switch that shows only the rows that differ.
+
+### Improved
+- The 60 ready business sites and 19 of the one-page templates were refreshed: more than a thousand dated sections (page headers, FAQs, calls to action, steps, checklists, forms, price lists) moved to the newer designs. Opening sections are unchanged.
+- Contact pages no longer repeat the same address and hours three times, and closing calls to action no longer repeat the footer's sentence.
+- Topic-card FAQs keep the last row balanced with five, seven or eight topics; a two-column price list keeps two columns on wide screens.
+- Dark mode: section labels on brand-coloured sites, tip notices and inverted call-to-action boxes stay readable.
+- Ready templates no longer use the glow background pattern by default.
+
+### Fixed
+- The analytics template printed the footer twice.
+- The dismiss button of the top bar did not hide the bar on some headers.
+- Buttons of the ledger and tone call-to-action designs were centred under left-aligned text.
+
+---
+
 ## [3.36.0] - 2026-12-06  ·  _Minor_
 **Ten New Business Sites**
 
