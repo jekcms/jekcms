@@ -8,6 +8,25 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.38.0] - 2026-12-08  ·  _Minor_
+**Free Edition Choices, One-Click Full Version, Light and Dark Review**
+
+### Added
+- Free edition: you choose one business site and one one-page template from the whole catalogue. The others stay visible and can be previewed. The header and footer design of the site you choose is applied too.
+- Page builder in the free edition: 28 basic blocks (text, image, gallery, video, cards, features, FAQ, team, testimonials, numbers, logos, call to action, contact form, map, newsletter and more). Other blocks show a badge. Sections that come with your chosen site can still be edited, moved and removed.
+- After you activate a paid licence on a free install, every lock opens at once. A card on the Licence screen and the dashboard installs the full version files in one click, and Install all adds every theme and plugin your licence includes.
+
+### Improved
+- Every page of the 60 business sites and the 35 one-page templates was reviewed in light and dark mode, on desktop and phone. Texts that contradicted each other (opening hours, counts), numbers split from their units and repeated sections were corrected.
+- Dark mode: brand-coloured lines, dots, icons and numbers stay readable on dark backgrounds, shadows no longer leave a light halo, and designs that are meant to stay dark stay dark.
+- Opening hours and short hyphenated words such as e-mail are no longer split at the end of a line.
+
+### Fixed
+- Phone layouts: tabs, comparison tables, hotspot markers, schedules and price cards that overflowed or stacked badly.
+- Project lists squeezed into a narrow column on some sites, and the search button that shrank to a small circle.
+
+---
+
 ## [3.37.0] - 2026-12-07  ·  _Minor_
 **Library Refresh: Headers, Footers, Sliders and Newer Sections**
 
