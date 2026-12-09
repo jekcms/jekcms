@@ -8,6 +8,34 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.38.1] - 2026-12-09  ·  _Patch_
+**Fixes from Live Install Tests: Licence, Ready Sites, Site Design, Sitemap**
+
+### Improved
+- Licence: your first site is registered on its own when you enter the key. Additional sites are added under My licences. Before you deactivate a licence, a clear notice explains what happens.
+- Switching to another ready site removes the pages of the previous one, keeps clean addresses and rebuilds the menu. If you edited pages, you are asked first, and Go back still restores the earlier state.
+- The sample brand name of a ready site is replaced by your site name everywhere, including page texts, footer and contact details.
+- A one-page template installed on a site that already has a business site is added as a separate page. Your home page, menu and colours stay as they are.
+- Site design: the accent colour and font you choose now reach the home page, the header button, inner pages and forms.
+- Basic page templates are built from basic blocks only, so every section can be duplicated in the free edition. The site wizard lists only the designs of the type you picked.
+- Locked items link to the pricing page and offer an I have a key shortcut. After a paid licence, missing plugins are installed but left switched off.
+
+### Fixed
+- Sitemap: posts were missing right after setup with sample content, and the news sitemap was empty.
+- The page set as home page no longer opens at its own address as a copy; it redirects to the site root.
+- News sites mark posts as news articles by default, and the readiness screen reports the real state.
+- Draft preview from the editor opened a not-found page. Visitor comments now show a confirmation.
+- With two forms on one page, only the form that was sent shows the success message. The message is scrolled into view.
+- Roles: the licence screen is for administrators only, and authors can use the SEO score panel.
+- Setup: a false warning about page addresses at the end, the package file left in the site folder, and missing tables that filled the error log.
+- Author addresses keep Turkish letters as their Latin equivalents. Dark mode fixes on the contact page card, the single logo and comment fields.
+- Contact forms: the panel warns when notification e-mails cannot be sent.
+
+### Security
+- Paid features now follow the licence, not the installed files: without a valid paid licence the free edition limits apply again.
+
+---
+
 ## [3.38.0] - 2026-12-08  ·  _Minor_
 **Free Edition Choices, One-Click Full Version, Light and Dark Review**
 
