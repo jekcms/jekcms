@@ -8,6 +8,14 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.39.2] - 2026-12-10  ·  _Patch_
+**One Main Heading on Ready-Site Home Pages**
+
+### Fixed
+- Home pages built with the page builder (all ready sites and one-page templates) had two main headings: the site name in the header and the opening headline. The opening headline is now the only main heading, which is what search engines expect. Nothing changes in how the page looks.
+
+---
+
 ## [3.39.1] - 2026-12-10  ·  _Patch_
 **Fixes from Live Tests: Post Section Page, Draft Preview, Address Prefixes**
 
