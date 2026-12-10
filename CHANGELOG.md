@@ -8,6 +8,17 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.39.4] - 2026-12-11  ·  _Patch_
+**Sample Posts in Every Business Ready Site, Readable Text on Photo Openings**
+
+### Added
+- All 60 business ready sites now come with four sample posts in Turkish and English, so the post section is not empty after install. The posts are practical guides written for each sector and link to the site's own pages.
+
+### Fixed
+- On openings with a photo behind the text, the label, headline and description could be hard to read over bright parts of the photo. A soft dark ground now sits behind the text only; the rest of the photo is unchanged. Applies to the photo, cover and poster openings and to 16 slider designs.
+
+---
+
 ## [3.39.3] - 2026-12-10  ·  _Patch_
 **Readable Labels on Dark Designs, Cleaner Preview, Clean Post Addresses After Reinstall**
 
