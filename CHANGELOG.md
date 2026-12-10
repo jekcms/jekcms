@@ -8,6 +8,36 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.39.0] - 2026-12-10  ·  _Minor_
+**Post Section for Business Sites, Post Page Designs and Address Structure**
+
+### Added
+- Post pages: a business or one-page site can now have a post section such as Articles, News or Announcements. A new screen under Appearance sets the section name and address, the list design and the single post design, with a live preview.
+- Eight list designs for the section page: card grid, image list, featured and grid, article index, with sidebar, timeline, topic files and notice board. Category tabs, search, page numbers or a load more button, excerpt length and image shape are adjustable.
+- Six single post designs built from four new blocks (post heading, post body, author, comments): plain centred, with sidebar, cover image opening, long article, expert article and notice. Table of contents, reading progress, share buttons, related posts and a closing call to action can be switched on or off.
+- Ready sites set up their own post section with a fitting name, and the link is added to the menu or the footer. Seven sites come with real sample posts instead of static article pages.
+- Address structure under Settings: post name only, section and post name, category and post name, or year, month and post name. Category and tag prefixes can be renamed. Old addresses redirect to the new ones in one step.
+
+### Improved
+- Going back from a ready site only undoes what the setup wrote. Settings, pages, menu links and categories you changed afterwards are left alone, and an interrupted setup can be undone cleanly.
+- Previews in the panel no longer show the cookie notice, do not load analytics or ads, and do not count as a read.
+- The free edition gains four basic post blocks (32 basic blocks in total) with one list design and one post design. The other designs open with a paid licence.
+- New Turkish installs start with the Istanbul time zone, a Turkish date format and Turkish menu names. The licence screen speaks the panel language.
+- A no-access screen explains what happened and offers a way back: the dashboard for authors, the site and Sign out for subscribers.
+- The font you choose in Site design now also reaches theme headings.
+
+### Fixed
+- Sites installed in a subfolder: about 290 links in themes pointed to the domain root. Every link is now built from the site address.
+- A one-page template could not be installed on a site that already had a business site, because the install window did not open.
+- Add section in the page builder placed the new section below the footer.
+- Sign-in was refused as too fast when the browser filled in the form. Protection against repeated attempts is unchanged.
+- After an update, the database version could go down and earlier update steps ran again. Two tables missing on updated sites filled the error log.
+- When a licence ended, the screens of paid plugins stayed open in the panel.
+- Post editor: the first save stayed on the new post screen, and a saved post was still offered as an unsaved draft.
+- A page number beyond the last page returns a real not-found page instead of an empty list.
+
+---
+
 ## [3.38.1] - 2026-12-09  ·  _Patch_
 **Fixes from Live Install Tests: Licence, Ready Sites, Site Design, Sitemap**
 
