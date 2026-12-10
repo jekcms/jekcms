@@ -8,6 +8,16 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.39.3] - 2026-12-10  ·  _Patch_
+**Readable Labels on Dark Designs, Cleaner Preview, Clean Post Addresses After Reinstall**
+
+### Fixed
+- With the brand colour tone selected, the small label above the headline was hard to read on designs that paint their own dark ground: the photo and night openings, dark slider designs and several dark feature sections. The label now stays light on these designs.
+- Installing a ready site again after Go back no longer adds -1 to the addresses of its sample posts.
+- Previews no longer print the analytics consent script, and the Google plugin loads no analytics or ad code in previews. Previews are marked noindex.
+
+---
+
 ## [3.39.2] - 2026-12-10  ·  _Patch_
 **One Main Heading on Ready-Site Home Pages**
 
