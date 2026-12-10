@@ -8,6 +8,21 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.39.1] - 2026-12-10  ·  _Patch_
+**Fixes from Live Tests: Post Section Page, Draft Preview, Address Prefixes**
+
+### Improved
+- Page builder: deleting a section asks for confirmation in the panel's own dialog.
+- Ready sites: Go back reports how many sample posts were moved to the trash. If the post section address is already in use, the install window says so before and after setup.
+
+### Fixed
+- A post section created from the Post pages screen showed only its title, without the post list. The page now comes with the list, and section pages created earlier are repaired on their own.
+- Draft preview from the editor now uses the single-post design you selected and no longer loads analytics, ads or the cookie notice.
+- Address structure: the words kategori and etiket can be used as category and tag prefixes. When a prefix is refused, the message names the field and the reason.
+- The sample address on the address structure screen includes the folder when the site runs in a subfolder.
+
+---
+
 ## [3.39.0] - 2026-12-10  ·  _Minor_
 **Post Section for Business Sites, Post Page Designs and Address Structure**
 
