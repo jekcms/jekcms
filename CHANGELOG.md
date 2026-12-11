@@ -8,6 +8,16 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.40.3] - 2026-12-12  ·  _Patch_
+**Customer Quotes on the Ring: Progress Arc, Centred Heading, Pause Button**
+
+### Fixed
+- In the customer quotes design where people sit on a ring around the quote, the progress arc around the active person was squeezed and sat off centre, so it looked like a second outline under the picture. The arc is now a full circle around the picture and starts at the top.
+- The section heading of this design is centred above the ring unless left or right alignment is chosen, and the ring keeps a clear distance from the heading.
+- The pause button sits inside the ring under the quote instead of the lower right corner.
+
+---
+
 ## [3.40.2] - 2026-12-11  ·  _Patch_
 **Globe Switcher at Every Desktop Width, Most Read Box on Newer Databases**
 
