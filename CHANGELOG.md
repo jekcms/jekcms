@@ -8,6 +8,15 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.40.2] - 2026-12-11  ·  _Patch_
+**Globe Switcher at Every Desktop Width, Most Read Box on Newer Databases**
+
+### Fixed
+- The 3.40.1 fix for the header layout with the logo in the middle only applied on screens up to 1240 px wide, so on wider screens the menu still folded into the menu button when a second language was on. The globe icon switcher now applies at every width.
+- On servers whose database gives new tables a different text sorting rule than older tables, the most read post figures on the dashboard could stay empty and an error was written to the database log. The query now works with both rules.
+
+---
+
 ## [3.40.1] - 2026-12-11  ·  _Patch_
 **Language Switcher Fits the Split Header, Licence Messages in the Panel Language**
 
