@@ -8,6 +8,16 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.40.1] - 2026-12-11  ·  _Patch_
+**Language Switcher Fits the Split Header, Licence Messages in the Panel Language**
+
+### Fixed
+- In the header layout with the logo in the middle, turning on a second language could push the menu out of the bar on desktop, so the menu button appeared instead of the menu. The language switcher now shows as a globe icon in this layout and the menu stays in place.
+- When a menu does not fit this layout on desktop and folds into the menu button, the logo stays on the left and the buttons on the right; before, they gathered on the left half of the bar.
+- Four licence refusals from the licence server (domain registered with another licence, invalid key format, key not found, developer licence outside localhost) are shown in the panel language with a next step.
+
+---
+
 ## [3.40.0] - 2026-12-11  ·  _Minor_
 **Multilingual Sites: Every Language at Its Own Address**
 
