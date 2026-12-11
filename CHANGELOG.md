@@ -8,6 +8,32 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.40.0] - 2026-12-11  ·  _Minor_
+**Multilingual Sites: Every Language at Its Own Address**
+
+### Added
+- A site can now be published in more than one language. The default language stays at the addresses it has today; each added language lives under its own prefix such as /en. Nothing changes on a site that stays in one language.
+- New Languages screen: add a language in three steps, keep it visible only to you while you prepare it, publish it when it is ready, hide it again, change the default language or remove a language. Translations of posts, pages, categories, tags and menus are linked to their originals; each language has its own addresses, and the same address can be used in two languages.
+- The post editor and the post, page, category and tag lists show which translations exist and which are missing, and open a translation with one click. Content that has no translation is not shown in that language.
+- The page builder has a language bar: the translation keeps the layout and design of the original page, and fields that are not translated yet or whose original changed afterwards are marked.
+- Adding a language to a business ready site or a one-page site brings its pages, sample posts, legal pages and menu in that language from the site's own texts.
+- Translation with AI: posts, pages, categories, tags, menus and interface texts can be translated with the AI provider connected to the site. AI translations always open as drafts for review, and a glossary keeps brand names and chosen terms unchanged.
+- Site name, tagline, header and footer texts, form labels and the theme's interface texts can be translated per language on the Languages screen.
+- Visitors switch language from the header; on classic themes a slim language bar appears at the top of the page. The switcher opens the translation of the page being viewed.
+- For search engines each language gets hreflang links with x-default, its own canonical address, its own sitemap, its own RSS feed and its own llms.txt.
+- REST API and MCP: language list, translations of a post, creating a translation and AI translation jobs. Webhook payloads carry the language and the translation group.
+- When an email cannot be sent, the panel now shows a notice with the reason.
+
+### Changed
+- The free edition publishes in one language; adding languages comes with the paid plans.
+- The publish quality check no longer treats a translation as a copy of its original.
+- The update rebuilds the posts table once. Posts that share the exact same publish time may change places with each other in lists.
+
+### Fixed
+- On some ready sites the "Topics" section on the posts page showed too few posts. The section now uses its intended layout, and existing sites repair themselves once.
+
+---
+
 ## [3.39.4] - 2026-12-11  ·  _Patch_
 **Sample Posts in Every Business Ready Site, Readable Text on Photo Openings**
 
