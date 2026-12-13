@@ -8,6 +8,15 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.40.10] - 2026-12-13  ·  _Patch_
+**Opening Section Shows at Once Under a Top Strip**
+
+### Fixed
+- When a page starts with a thin strip (announcement bar, landing header, marquee, notice or trust bar), the opening section under it now also appears without its entrance animation, so it does not shift while the page loads.
+- In slider designs that show one slide at a time, the hidden slides load after the first one instead of at the same time, so the first picture arrives sooner on phones.
+
+---
+
 ## [3.40.9] - 2026-12-13  ·  _Patch_
 **Pages Carry Only the Styles They Use**
 
