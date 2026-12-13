@@ -8,6 +8,16 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.40.4] - 2026-12-13  ·  _Patch_
+**Home Link in Every Language, Post List Fits on Laptop Screens**
+
+### Fixed
+- On a multilingual site, a menu item that points to the page chosen as the homepage now opens the homepage of the visitor's language (/ or /en). Before, it opened the page's own address, such as /en/home, and only reached the homepage through a redirect.
+- A custom menu item that links to the site's own home address (as ready sites set up their Home item) now opens the English homepage on English pages instead of the Turkish one.
+- The post list in the panel fits on 1280 and 1366 px screens without sideways scrolling: the time sits under the date, and table cells are a little narrower on screens up to 1400 px.
+
+---
+
 ## [3.40.3] - 2026-12-12  ·  _Patch_
 **Customer Quotes on the Ring: Progress Arc, Centred Heading, Pause Button**
 
