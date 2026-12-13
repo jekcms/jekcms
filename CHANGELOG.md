@@ -8,6 +8,15 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.40.11] - 2026-12-13  ·  _Patch_
+**Cookie Notice After the First Screen**
+
+### Improved
+- The cookie notice appears on the visitor's first scroll, tap or key press, or four seconds after the page has loaded, instead of sliding in while the first screen is still being drawn. Until the visitor decides, no tool that needs consent is loaded, as before.
+- If the first section of a block page has no priority picture, its first picture is fetched with high priority.
+
+---
+
 ## [3.40.10] - 2026-12-13  ·  _Patch_
 **Opening Section Shows at Once Under a Top Strip**
 
