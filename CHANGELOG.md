@@ -8,6 +8,17 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.40.12] - 2026-12-13  ·  _Patch_
+**Opening Picture Requested Right Away**
+
+### Improved
+- On pages built with the page builder, the opening picture is announced at the very top of the page with the same size choices as the picture itself, so the browser starts downloading it before it has read the page styles. Phones still get the smaller copy and the file is downloaded once.
+
+### Fixed
+- In carousels that show the neighbouring slides, links and buttons in a neighbour slide leave the keyboard tab order while the slide is hidden from screen readers, and come back when it becomes the current slide.
+
+---
+
 ## [3.40.11] - 2026-12-13  ·  _Patch_
 **Cookie Notice After the First Screen**
 
