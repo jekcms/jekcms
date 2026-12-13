@@ -8,6 +8,23 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.40.6] - 2026-12-13  ·  _Patch_
+**Readable Text on Every Brand Colour, Faster First Screen**
+
+### Fixed
+- The first three pictures of a page's first section load right away. In sliders that show the next slide beside the current one, that picture used to wait, and phones measured a slower page.
+- Buttons in dark and photo sections with the vivid accent setting pick black or white text from the button colour's real brightness, so mid-tone brand colours such as blue and purple get readable text.
+- In a header with the brand colour as background, secondary texts use the full text colour instead of a faded one, and the current menu item in the slash menu style keeps its accent hue but is darkened on light headers and lightened on dark ones until it is easy to read.
+- The fold-away menu that tucks its items beside the current page while you scroll hides them with a short fade instead of leaving them half transparent.
+- Footer designs with a brand-coloured panel (card grid, split panel, tiered) show their small heading and text at full strength, and step numbers and required-field marks in the footer lean more toward the text colour.
+- Case study tabs fade only the client logos, not the tab names, and the dark product screen and sticky features designs use a lighter grey for notes.
+- Status tags in product screen drawings are a shade darker and easy to read on their tinted background.
+- The wide hotspot picture fills its frame without being stretched.
+- On phones the step markers under a slider are at least 24 px wide, and one-link lines in the footer text are 24 px tall, so they are easy to tap.
+- The day buttons of the schedule block are announced as a group of options instead of tabs.
+
+---
+
 ## [3.40.5] - 2026-12-13  ·  _Patch_
 **First Section Shows at Once, Readable Button Text, Bigger Slider Dots**
 
