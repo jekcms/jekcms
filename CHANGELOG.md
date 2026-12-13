@@ -8,6 +8,14 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.40.7] - 2026-12-13  ·  _Patch_
+**Lighter Template Photos on Phones**
+
+### Improved
+- Photos that come with page templates and site kits get an 800 px copy the first time a page shows them, and phones download that copy instead of the full-size file. A typical opening picture drops from about 200 KB to under 40 KB on a phone.
+
+---
+
 ## [3.40.6] - 2026-12-13  ·  _Patch_
 **Readable Text on Every Brand Colour, Faster First Screen**
 
