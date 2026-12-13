@@ -8,6 +8,14 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.40.8] - 2026-12-13  ·  _Patch_
+**Headings Keep Their Place While Fonts Load**
+
+### Fixed
+- Each of the 70 fonts you can pick in the page and site design now comes with a stand-in sized to match it. Until the font arrives, text is drawn with that stand-in at the same width and line height, so a heading no longer gains or loses a line when the font loads and the sections below it stay in place.
+
+---
+
 ## [3.40.7] - 2026-12-13  ·  _Patch_
 **Lighter Template Photos on Phones**
 
