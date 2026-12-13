@@ -8,6 +8,14 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.40.9] - 2026-12-13  ·  _Patch_
+**Pages Carry Only the Styles They Use**
+
+### Improved
+- A page built with the page builder used to carry the styles of every design option of each section it contains. It now keeps only the rules that match something on the page, so the section styles shrink by 60 to 85 percent (for example from 365 KB to 95 KB) and the browser lays out the page faster. The editor preview still loads every style, so new sections and designs show up at once.
+
+---
+
 ## [3.40.8] - 2026-12-13  ·  _Patch_
 **Headings Keep Their Place While Fonts Load**
 
