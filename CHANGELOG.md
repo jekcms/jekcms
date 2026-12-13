@@ -8,6 +8,20 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.40.5] - 2026-12-13  ·  _Patch_
+**First Section Shows at Once, Readable Button Text, Bigger Slider Dots**
+
+### Fixed
+- The first section of a page no longer waits for its entrance animation: its heading and text are on screen as soon as the page opens, and its background picture loads first. Phones show the main content sooner, and PageSpeed measures a faster page. Sections further down still animate as you scroll.
+- The text on brand-coloured buttons in the header and footer is chosen from the colour's real brightness, so it stays readable on every brand colour (at least 4.5:1). Before, some mid-tone colours such as teal, orange and light purple got white text that was hard to read.
+- Slider dots and line indicators have a 24 px touch area while keeping their look, so they are easier to tap on phones.
+- The grey labels and the green, orange and red status tags in product screen drawings are darker and easy to read on white.
+- Headings inside the Values, Menu list and Columns blocks follow the page outline (under the section heading), so screen readers announce them in the right order.
+- The giant site name in the Wordmark footer is drawn as decoration, so screen readers skip it and accessibility checks no longer count it as low-contrast text.
+- The sticky features block no longer marks its items as tabs, which screen readers expected inside a tab list.
+
+---
+
 ## [3.40.4] - 2026-12-13  ·  _Patch_
 **Home Link in Every Language, Post List Fits on Laptop Screens**
 
