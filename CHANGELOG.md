@@ -8,6 +8,14 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.40.13] - 2026-12-13  ·  _Patch_
+**Opening Picture Loads in Page Order Again**
+
+### Fixed
+- The early request for the opening picture added in 3.40.12 is removed. On slow phone connections it shared the line with the page itself, and the first screen appeared later instead of sooner.
+
+---
+
 ## [3.40.12] - 2026-12-13  ·  _Patch_
 **Opening Picture Requested Right Away**
 
