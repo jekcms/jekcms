@@ -8,6 +8,18 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.40.14] - 2026-12-14  ·  _Patch_
+**No Line Jumps While Fonts Load**
+
+### Fixed
+- Headings set in medium (500) weight and buttons in semibold (600) keep their line count when the web font arrives; the stand-in font now has its own width for every weight instead of borrowing the regular or bold one.
+- With "Heading letter case: UPPERCASE", the stand-in font is measured on capital letters, so tall condensed heading fonts such as Bebas Neue no longer push the heading onto an extra line for a moment.
+- On phones, two buttons side by side in the opening section keep a little spare room, so they stay on one row whichever font is showing.
+- Menu items in the header layout with boxed menu items are easier to read on a coloured header strip.
+- Footer links to the legal pages have a 24 px tall touch area on computers too.
+
+---
+
 ## [3.40.13] - 2026-12-13  ·  _Patch_
 **Opening Picture Loads in Page Order Again**
 
