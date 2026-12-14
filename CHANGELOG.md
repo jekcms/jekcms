@@ -8,6 +8,28 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.41.2] - 2026-12-14  ·  _Patch_
+**Moving a WordPress Business Site, and Clearer Theme Lists**
+
+### Added
+- Moving from WordPress now covers business sites and landing pages. Pages built with Elementor, Divi, WPBakery, Beaver Builder, Avada or Enfold come over with their headings, text, images, buttons, lists and videos. The builder's own layout is not copied.
+- If WordPress opened on a static page, jekcms opens on the same page. The WordPress posts page becomes the posts section page, which lists your posts.
+- Portfolio, services, team and other content types come over as pages, and their old addresses redirect to the new ones.
+- Forms from Contact Form 7, WPForms, Gravity Forms, Ninja Forms, Elementor and similar plugins are replaced by the jekcms contact form. You can also type [contact-form] into any page to show it.
+- The jekcms Migrator plugin for WordPress is updated to 1.2.0 to export all of the above. Moving straight from the WordPress database in the installer reads the same information.
+- The sample photos of an installed site kit are listed in Media, so you can reuse or replace them.
+
+### Changed
+- In the free edition, the installer and the Themes screen also list the blog and news themes of the paid plans. They are dimmed, marked "Paid plans" and cannot be selected.
+- When a business site or landing page is installed, the Themes screen says which design the site uses. The blog theme is marked "On post pages", because it only styles the post and category pages.
+- Imported WordPress pages no longer get an excerpt made from their text, which appeared as a run-on line under the page title.
+
+### Fixed
+- Right after installation, Search Console signals no longer report the sitemap as broken while the site is still setting up its pages. The check now looks again a few seconds later before it warns.
+- The "alt text missing" count in Media no longer includes a site kit's sample photos.
+
+---
+
 ## [3.41.1] - 2026-12-14  ·  _Patch_
 **Free Edition Sites and a Sample Content Step**
 
