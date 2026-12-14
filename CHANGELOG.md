@@ -8,6 +8,15 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.41.1] - 2026-12-14  ·  _Patch_
+**Free Edition Sites and a Sample Content Step**
+
+### Changed
+- In the free edition, the installer and the admin panel offer the business site and the landing page marked "Free edition". The other sector sites and landing pages show a "Paid plans" label and cannot be installed.
+- The installer asks about sample content on its own step, after the design: install with sample text and photos, or start empty. A note reminds you that the sample business name, people, phone numbers and addresses are made up and must be replaced before the site opens to visitors.
+
+---
+
 ## [3.41.0] - 2026-12-14  ·  _Minor_
 **Choose Your Site Type During Installation**
 
