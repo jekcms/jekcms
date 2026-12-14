@@ -8,6 +8,16 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.41.0] - 2026-12-14  ·  _Minor_
+**Choose Your Site Type During Installation**
+
+### Added
+- The installer's third step first asks what kind of site you are building: a business site, a blog or news site, or a landing page.
+- A business site is chosen from the 60 ready-made sector sites, filtered by sector; a landing page from the one-page designs. Blogs keep the theme list as before.
+- The chosen site is set up as the installation finishes: its pages, header menu, header, footer and, if ticked, sample text and photos. The site opens finished, not empty.
+
+---
+
 ## [3.40.14] - 2026-12-14  ·  _Patch_
 **No Line Jumps While Fonts Load**
 
