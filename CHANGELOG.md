@@ -8,6 +8,14 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.46.1] - 2026-12-16  ·  _Patch_
+**Settings History Stays Small**
+
+### Fixed
+- The settings history no longer stores the site design's working state on every change, so the table stops growing by megabytes and backups stay small. Records left by earlier versions are removed by the regular clean-up; your own setting changes and their undo stay as they are.
+
+---
+
 ## [3.46.0] - 2026-12-16  ·  _Minor_
 **Move My Site: Any Kind of Site, Nothing Left Behind**
 
