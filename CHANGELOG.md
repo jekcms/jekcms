@@ -8,6 +8,209 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.46.0] - 2026-12-16  ·  _Minor_
+**Move My Site: Any Kind of Site, Nothing Left Behind**
+
+### Added
+- Sites written in PHP, Joomla, OpenCart, Laravel and similar systems on the same hosting are now recognised and moved. Pages are read as visitors see them, and photos and files are copied straight from the server.
+- Plain HTML sites are found in more folder layouts, including an old site kept in a subfolder, and old table-based pages are read as normal content.
+- Read the rest: when a site has more pages than were read, the remaining pages are listed and one button reads them into the same archive. You can also stop reading at any point and continue with what was read.
+- Before publishing you choose which pages and posts to bring, and you can correct their names.
+- WordPress comments move with their posts. Custom content types, unused library files and sub-sites are brought in too.
+- If your domain is changing, a ready redirect file and an address list are offered for the old hosting.
+- Move my site now has an entry in the site setup wizard and on an empty dashboard.
+
+### Improved
+- The pages in your menu are read first, so a page limit never leaves out About or Contact.
+- The report counts what was really saved. Anything that could not be read or moved is listed with its reason, and a site that could not be read is no longer shown as finished.
+- Long pages, wide tables, links inside text and SVG images arrive complete. A photo or file that could not be brought leaves a visible note in its place.
+- Undo keeps what you changed after publishing: edited pages stay as drafts, and your own posts, categories and trash are untouched. The confirmation lists what will be removed and what stays.
+- A move interrupted by the server continues where it stopped, without repeated or missing pages.
+- Old addresses with a question mark (such as page.php?id=5), old photo and file addresses and index.html now lead to the right new address.
+- Clear messages when an address is mistyped, when a site blocks reading, and when a site is drawn by scripts in the browser. Domain names with Turkish characters are accepted.
+
+### Fixed
+- Password-protected and scheduled WordPress content is no longer published openly; protected pages stay as drafts and scheduled posts keep their date.
+- One old author now becomes one author account.
+- A design's sample header button no longer goes live pointing at a page that doesn't exist.
+- Full backups no longer fail on sites whose settings history has grown very large.
+
+---
+
+## [3.45.0] - 2026-12-16  ·  _Minor_
+**Move My Site: Bring Your Current Website Into jekcms**
+
+### Added
+- New Move my site screen. Enter your current site's address, or pick the old site found on the same hosting, and jekcms gathers its pages, posts, photos, files and contact details.
+- Everything found is kept in a move archive first, so nothing is lost even if a part doesn't fit the new design.
+- Three designs are suggested for your site, each previewed with your own content. You can keep your page order or use the design's page layout.
+- Everything is prepared as a draft. A report shows how much moved into the design, how much moved as text and what needs a look.
+- Publishing brings photos in as WebP, sets up pages, posts, menu and footer, and redirects old addresses to the new pages so links keep working.
+- One click undoes the whole move. The free edition can move into the free designs.
+
+---
+
+## [3.44.3] - 2026-12-16  ·  _Patch_
+**Free Filter on the Page Builder Start Screen**
+
+### Added
+- On the free edition, the template list on the page builder's start screen has a Free filter next to All. Paid installations don't show it.
+
+---
+
+## [3.44.2] - 2026-12-16  ·  _Patch_
+**Free Filter in the Page Builder**
+
+### Added
+- On the free edition, the page builder's section, element and ready-page pickers have a Free filter right after All that lists only what the free edition can add. Paid installations don't show it.
+
+---
+
+## [3.44.1] - 2026-12-16  ·  _Patch_
+**Free Filter in the Site Kits**
+
+### Added
+- On the free edition, the business site and one-page lists have a Free filter next to All that shows only what can be installed. Paid installations don't show it.
+
+---
+
+## [3.44.0] - 2026-12-16  ·  _Minor_
+**Free Edition Limits and New Section Designs**
+
+### Added
+- Twenty new section designs: services as tabs, a price list, photo cards or one featured service; contact forms with channel tiles or underlined fields; quote forms on one sheet, with a live summary card or one question at a time; two footers; logo groups side by side or as a card deck; star and bar feedback; two quote layouts; two hero layouts with images inside the headline or a wide image that opens as you scroll; a slider with screenshots in a browser window.
+
+### Changed
+- In the free edition each basic block offers its first five designs and the basic page elements; other designs and elements show a Paid badge. Sections already on a page keep working.
+- The free site kits and the one-page template are built only from what the free edition offers, and copying a page in the free edition leaves paid parts out.
+- Site-wide design, the content wizard, the SEO assistant and image conversion are part of the paid plans.
+
+---
+
+## [3.43.1] - 2026-12-15  ·  _Patch_
+**Security Review Fixes**
+
+### Fixed
+- The author, category and search headers show a sample in the page builder even before the site has posts.
+
+### Security
+- Authors could get a script into a post by writing an event handler after a slash instead of a space, or through an animated SVG link. The content filter now reads every tag attribute by attribute, the way a browser does, and removes these.
+- Autosave and restoring an earlier version now apply the same rule as the Save button: only admins and editors can keep raw HTML, everyone else's content is cleaned.
+- Featured images pulled in by the content queue are downloaded only from public addresses. Each redirect is checked again, and the connection stays on the address that was checked. Images added through the API by URL are downloaded outside the site folder.
+- Authors can no longer store SEO analysis results on other people's posts, or change or delete text snippets someone else saved. Dashboard figures for the whole site are for admins and editors only.
+- After a comment or the contact form, visitors are sent back only to a page on this site.
+
+---
+
+## [3.43.0] - 2026-12-15  ·  _Minor_
+**Write With AI in the Page Builder**
+
+### Added
+- Every section in the page builder has a Write with AI button. You can say what to stress, for example that you are family-run, and the headings, text and button labels are written for your business and page. Images, links and design stay as they are, and Undo brings the old text back.
+- It only rewrites text that is already there. Empty fields stay empty, because in many sections an empty field means that part is switched off. It never invents prices, phone numbers, years, figures or client names, and a fact already in the text stays as it is.
+- Available in the paid plan with an AI key connected in Settings → API.
+
+---
+
+## [3.42.7] - 2026-12-15  ·  _Minor_
+**Content Studio Adapts to Business, One-Page and News Sites**
+
+### Changed
+- Business sites: the studio opens with your site's pages and the posts section. Trend topics, writer and newsletter checks no longer appear. Articles are written for the business: questions customers ask, guides and explanations, with links to your own pages, and no invented prices or client names.
+- One-page sites: the studio lists the page and offers to add a posts section. Article tools appear once the section is on.
+- News sites: the wizard asks for a news beat instead of a niche and defaults to 400-800 words. Articles follow news style: the fact first, sources named in the sentence and explicit dates.
+- Business sites built on a recipe or travel theme no longer get recipe ingredients or trip fields in their articles.
+
+---
+
+## [3.42.6] - 2026-12-15  ·  _Patch_
+**Clearer Image Conversion and a WebP Copy for Older Browsers**
+
+### Fixed
+- Media library: on the free plan the note now says that AVIF/WebP conversion is part of the paid plan, instead of claiming the server cannot create WebP. A switched-off setting and a real server limit each get their own note.
+- Browsers that cannot show AVIF now receive the WebP copy of the same image at the same address, so logos and other images that do not use a picture element still appear everywhere.
+- The site icon and the home-screen icon stay PNG on upload, because Google's icon crawler and iPhones do not read AVIF.
+
+---
+
+## [3.42.5] - 2026-12-15  ·  _Patch_
+**Cleaner Updates, Licence and Backups Screens**
+
+### Changed
+- Updates: the three tabs sit in a row above the page instead of a mostly empty side column. Version, licence and last check share one status strip with plain labels, and the automatic update choices are radio options that each show a short note.
+- Licence: the details sit in a tidy table with an Active or Lapsed label next to the title, and the feature list shows what your plan includes at a glance. The key entry screen uses the panel's own black-and-white look in both dark and light mode.
+- Backups: the tab bar and the four figures at the top match the rest of the panel, without capital letters or a coloured active tab.
+
+---
+
+## [3.42.4] - 2026-12-15  ·  _Patch_
+**Tidier General, SEO and Redirect Settings**
+
+### Changed
+- Social media profiles show each network with its own logo in two columns, and a count of how many are added. A username such as @name can be typed straight into the field.
+- Site information is split into two cards: the site's name and description, and its address and e-mail addresses. The HTTPS switch sits on its own row.
+- Localization shows the four fields in a 2×2 grid, with language names in their own language and the date example in the panel language.
+- Reading settings pair related fields side by side. Media settings gather Image Optimizer+, size, quality, conversion and thumbnail sizes into one card, with the sizes in a clean table.
+- The status boxes at the top of SEO settings and the redirect manager use plain labels and small status dots instead of capital letters and coloured backgrounds.
+
+---
+
+## [3.42.3] - 2026-12-15  ·  _Patch_
+**Mail, Security, Advanced and Server Settings Redesigned**
+
+### Changed
+- Mail, Security, Advanced and Server settings use the same card layout and heading sizes as the rest of Settings.
+- Security opens with a single protection list: each safeguard with a short note and its status, instead of coloured boxes repeating the same information. Protected forms sit inside the reCAPTCHA card; the reCAPTCHA test appears only once a site key is saved.
+- Mail settings offer SMTP presets for Hostinger, Gmail, Outlook, Yandex, SendGrid and Mailgun: one click switches to SMTP and fills the server, port and security fields.
+- Advanced settings are grouped into two cards: Site behaviour (reading mode, lazy images, maintenance mode) and Cache and maintenance (page cache, automatic cleanup, clean now).
+- Server settings list the SEO status and real-user performance reports in one card, and the environment as a clean table.
+
+---
+
+## [3.42.2] - 2026-12-15  ·  _Patch_
+**Analytics Integrations and Current AI Models**
+
+### Changed
+- Settings > Analytics lists each integration on its own row with its logo, what it does, whether it is active and a link to where you find the ID: Google Analytics 4, Tag Manager, AdSense, Meta Pixel, Search Console, Bing, Yandex and Pinterest.
+- Site verification codes for Search Console, Bing, Yandex and Pinterest moved from the SEO tab to Analytics, next to the other Google tools. Search Console also shows whether your Google account is connected.
+- Custom scripts sit in a section you open when needed, with a note that they run without waiting for cookie consent.
+- Settings > API shows the model each provider uses next to its name, marks a saved model that is no longer offered, and lists usage per provider for the last 7 days.
+- AI model lists updated to the providers' current releases: Gemini 4, GPT-6.x, Claude Sonnet/Opus/Haiku 5.5 and Fable 5.2, DeepSeek V4.1, Qwen 4, Kimi K3.1, GLM 5.4, MiniMax M4, Mistral Large. A saved model the provider has retired moves to its successor automatically.
+
+### Fixed
+- A verification code pasted as the full tag is now reduced to its value; before, it was skipped on the site and verification failed.
+
+---
+
+## [3.42.1] - 2026-12-15  ·  _Patch_
+**A Clearer Branding Screen**
+
+### Changed
+- Settings > General > Branding is reorganised into three cards: Logo, Site icons and Share image. Each item has its own row with what it is for, the recommended size and the upload or "make from name" control.
+- Logos are previewed on the background they are used on: the main logo on light, the dark background logo on dark. The 2x versions for high-resolution screens sit in a section you open when needed.
+- The upload limit is shown once at the top of the screen instead of under every box. Files can be dropped onto the boxes.
+- "Make from site name" for the share image shows its preview as soon as you open it.
+
+### Fixed
+- Removing the share image now clears its box; before, the image stayed on screen.
+- A file over the upload limit no longer appears in the preview after it is refused.
+
+---
+
+## [3.42.0] - 2026-12-15  ·  _Minor_
+**Designs for Author, Category and Search Pages**
+
+### Added
+- On business sites and landing pages, author, category and search pages open with their own header. The author page shows the photo, bio, number of posts, the topics the author writes about and the profile links. The category page shows its description and related categories. The search page has a search box, the result count and filters by category.
+- Appearance > Post pages has a new step, "Author and search", where you pick a design for each of these pages and see it in the live preview. There are three designs for author pages, three for category and tag pages and two for search results.
+- In the free edition the first design of each page is open. The other designs can be previewed and are saved on paid plans.
+
+### Changed
+- Author pages get a meta description written from the author's name and the site name instead of the site's general description.
+- Pages of search results keep the chosen category filter.
+
+---
+
 ## [3.41.2] - 2026-12-14  ·  _Patch_
 **Moving a WordPress Business Site, and Clearer Theme Lists**
 
