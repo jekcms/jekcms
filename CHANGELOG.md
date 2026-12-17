@@ -8,6 +8,21 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.47.0] - 2026-12-17  ·  _Minor_
+**Move on the Same Hosting: Next to Your Site, Live in One Click**
+
+### Added
+- The setup wizard now sees the site that is already in the folder and installs jekcms next to it instead of over it. Your current site stays online and none of its files are moved or deleted.
+- Preview on your own address: the new site opens at your real address, but only in your browser. Your visitors keep seeing the old site until you decide.
+- Go live with one click, and go back to your old site with one click at any time. No domain, DNS or e-mail setting changes.
+- After the install the panel opens Move my site with your old site already selected. A WordPress site is read from its own database on the same hosting; other sites are read from their pages.
+- Once live, old addresses are redirected to the new pages, WordPress short links (?p=…) reach the right post, and the old site's image and document files keep opening at their own addresses.
+- If your hosting's cache still shows the previous site after a switch, the panel says so and offers Check again. With WordPress and LiteSpeed Cache the cache is emptied as you go live.
+- While the new site is visible only to you, it sends nothing outside: no search engine notifications, social posts, newsletters or push messages. They start when you go live.
+- A "Move my current site" box on the customer panel's Downloads page and a new help page explain the three steps.
+
+---
+
 ## [3.46.1] - 2026-12-16  ·  _Patch_
 **Settings History Stays Small**
 
