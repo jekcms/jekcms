@@ -8,6 +8,25 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.47.1] - 2026-12-21  ·  _Patch_
+**Cleaner Search Console: Fewer 404s, Self-Healing Old Addresses, Readable Text**
+
+### Improved
+- Old addresses heal themselves: when a post's address was shortened or lengthened (a few words such as "in" or "the" added or removed), the old address now sends visitors and search engines to the post with a permanent redirect. Ambiguous cases stay as not found.
+- Addresses from older setups where Turkish letters had turned into hyphens (g-venlik, yaz-l-m) now redirect to the right category, tag or post.
+- Image addresses that lost or doubled their uploads folder redirect to the real file when it exists.
+- Indexing screen: when Google's own crawl reports that your pages answer with "access forbidden" (403) or a server error, a new first step says so, names an example page and explains what to check at the hosting company or CDN.
+- Readable text: muted text colours and in-post links that are too light on a white background are darkened just enough to pass the 4.5:1 contrast threshold, in light mode only. Buttons and backgrounds keep their colours.
+- Slider categories, numbers and counters, the privacy note under forms and the Google preferred-source box now meet the same contrast threshold.
+- robots.txt keeps search engines away from Cloudflare's e-mail protection address, and the form security endpoint tells search engines not to index it.
+
+### Fixed
+- Post images listed in structured data no longer get a doubled folder in their address (/uploads/uploads/…). Search engines had been collecting these as "not found" pages.
+- The organization logo in structured data now resolves to the uploads folder, so it no longer points at a missing address.
+- Like/heart/clap buttons under posts now have an accessible name that matches what is on screen, and the homepage slider no longer lets keyboard focus land on its hidden overlay link.
+
+---
+
 ## [3.47.0] - 2026-12-17  ·  _Minor_
 **Move on the Same Hosting: Next to Your Site, Live in One Click**
 
