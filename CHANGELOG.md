@@ -8,6 +8,19 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.47.4] - 2026-12-21  ·  _Patch_
+**Sitemaps List Only Canonical Pages, Homepage Titles Fit**
+
+### Improved
+- The homepage title (site name and tagline) stays within 60 characters: the tagline is shortened at a sentence or word boundary instead of being cut with an ellipsis.
+
+### Fixed
+- Posts whose canonical address points to another page are no longer listed in the sitemap, so Search Console stops reporting them as duplicates.
+- When a site is closed to search engines, its sitemap no longer lists addresses; robots.txt, page tags and the sitemap now say the same thing.
+- Recipe structured data names the author with their author page, the same person as in the article data.
+
+---
+
 ## [3.47.3] - 2026-12-21  ·  _Patch_
 **Fix for the Tag Style Setting**
 
