@@ -8,6 +8,14 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.47.3] - 2026-12-21  ·  _Patch_
+**Fix for the Tag Style Setting**
+
+### Fixed
+- Pages no longer stop with an error on sites where a tag style is selected in the post settings (3.47.2).
+
+---
+
 ## [3.47.2] - 2026-12-21  ·  _Patch_
 **Readable Buttons, Tags and Story Circles**
 
