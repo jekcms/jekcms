@@ -8,6 +8,15 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.47.2] - 2026-12-21  ·  _Patch_
+**Readable Buttons, Tags and Story Circles**
+
+### Fixed
+- Story circles in the footer strip get their accessible name from the visible title, so screen readers no longer hear the initial letter twice.
+- Tag pills without a theme colour, the date and author line on homepage cards, the travel theme's in-post links and the recipes theme's comment, newsletter and footer contact texts now meet the 4.5:1 contrast threshold.
+
+---
+
 ## [3.47.1] - 2026-12-21  ·  _Patch_
 **Cleaner Search Console: Fewer 404s, Self-Healing Old Addresses, Readable Text**
 
