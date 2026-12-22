@@ -8,6 +8,20 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.47.5] - 2026-12-22  ·  _Patch_
+**Search Engines See the Current Address**
+
+### Improved
+- Old addresses that lost their Turkish letters during an earlier move (gnlk-tutmann instead of gunluk-tutmanin) now open the right post when there is a single match.
+- llms.txt gives the same description as the homepage and links to posts and categories at the addresses chosen in your permalink settings.
+
+### Fixed
+- When the address of a post changes, its canonical address follows. Until now it could stay on the old address, which kept the post out of the sitemap. Existing posts are corrected on their own after the update.
+- Sites that never wrote a site description no longer introduce themselves with a default English sentence in llms.txt, feeds and structured data. The search description or the tagline is used instead.
+- A social profile field that only holds the network's homepage (such as https://facebook.com/) is no longer declared as a profile of the site or the author.
+
+---
+
 ## [3.47.4] - 2026-12-21  ·  _Patch_
 **Sitemaps List Only Canonical Pages, Homepage Titles Fit**
 
