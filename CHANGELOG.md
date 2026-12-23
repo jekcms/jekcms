@@ -8,6 +8,41 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.48.0] - 2026-12-23  ·  _Minor_
+**Seven New Page Elements, 57 New Designs, Editors Without Dead Settings**
+
+### Added
+- Seven new elements in the page builder: poll, order tracking, stories, coupons, loyalty card, product and service finder, and single product. Every text, image, link and list row can be edited, added and removed; colours, corners and fonts come from your site design.
+- Poll votes stay on your own site: one vote per visitor, and the results show in the editor as well.
+- 57 new designs, including dotted maps drawn from place names (regions of Turkey, Europe or the world), a booking request window, a business card with a contact QR code, a day calendar of offers, a photo wall you can drag, a letter-shaped testimonial, a needs-based price finder and a restaurant menu that swings the chosen dish onto the stage.
+- Tabs that speak to different audiences, photos that open larger when clicked, a link that adds an event to the visitor's calendar, and new hover effects for cards and pictures.
+- The header editor lists its rows one by one: announcement texts, contact details and buttons can be added, removed and reordered.
+
+### Improved
+- The page, header and footer editors show only the settings that change the design you picked. We measured every setting of every design in a real browser, fixed the ones that had no effect and hid the ones that do not apply.
+- Left, centre and right alignment now works cleanly in every section: heading, text, button and form share the same axis, and list rows stay readable from the left.
+- The compact spacing option works in all 54 footer designs. Links typed into a footer column look like the menu links next to them, and two more footers show the logo as an image.
+- The theme customizer follows the same rule. A setting that needs a design first appears once you choose that design, and the settings search takes you to the choice you need to make.
+
+### Fixed
+- The QR code of two-step login could not be read by some phones. It is drawn again and every sample we made was read back correctly.
+- Two visitors arriving at the same moment right after the cache was cleared could see a server error page.
+- Section settings are no longer lost when you switch designs, and the Change design window opens for every element.
+- On phones, long submenus are no longer cut off and the split menu keeps all its links. On computers, wide submenus stay inside the screen.
+- A social network you untick in the footer editor really disappears, and the footer button next to the proof strip opens the address you typed.
+- Contacts who left the newsletter could stay in the CRM list on sites without the downloads shop. They are removed at the next refresh.
+- Older quiz tables get their missing columns after the update.
+- Customizer settings that open with an on/off switch, such as the announcement bar text and colours, did not appear after you turned the switch on.
+- In the Lifestyle theme, switching the sidebar off on the home page or on posts left an empty column. In the Newspaper theme, category and search pages showed the table of contents of the last post in the list.
+- In the Health theme, the card settings did not reach category and search pages, and the excerpt and view count switches did nothing. They now work on every list.
+- In the Newspaper theme, the brand text written for the footer was never shown, the hero excerpt switch did not affect the sliding hero, and hiding the author's title left the word "Editor" in its place.
+- In the Affiliate theme, the category, author and date switches for the post header had no effect on articles, and neither did the narrow design of the save-for-later box. They work now, and the sidebar switches for pages without a sidebar are gone.
+- The logo height sliders now work in every theme. Newspaper, Starter, Travel, Affiliate and Health kept one or both logos at a fixed size, and Lifestyle stopped at 46 pixels on wide screens. In Affiliate, a wide logo was squeezed into a small square; it is readable now and the site name is no longer written a second time next to it. In the other themes, sites that never touched the setting keep their current logo size.
+- In Health, Lifestyle, Recipes, Travel, Trends and Personal, the built-in About and Contact links open the published page directly. On some sites they went through a redirect first.
+- Excerpts you switch on for related posts show even when excerpts are off for the other cards.
+
+---
+
 ## [3.47.5] - 2026-12-22  ·  _Patch_
 **Search Engines See the Current Address**
 
