@@ -8,6 +8,93 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.48.1] - 2026-12-25  ·  _Patch_
+**Plugins, Themes, Backups and Tools Checked One by One**
+
+### Improved
+- All 22 plugins were checked one by one, on a real installation and in a real browser. Every fix below comes with its own test.
+- Move my site was tried from start to finish with old sites written in HTML, PHP and WordPress. Old PHP sites with addresses like ?page=… are now read page by page, and the new address comes from the page's name.
+- Moving from WordPress also brings custom content types, the titles from your SEO plugin, the fields of plugin forms and the redirects in the Redirection plugin.
+- When you move your site, your own privacy and cookie texts are published and the ready-made ones become drafts. On the same hosting, site verifications, ads.txt and PDF documents keep opening at the same address.
+- Plain redirects in your old .htaccess file are carried over. Content that did not move, including text left in the old header and footer, is listed on the screen.
+- When you go live, files your old site kept closed to visitors stay closed, and an unfinished move cannot be opened to visitors. If your server keeps sending the old .html pages by itself, the screen says so and tells you how to fix it.
+- Comments moved from WordPress are shown under their posts.
+- Pages in another language on your old site are listed by name and published with one button. Until then their old addresses lead to the matching page.
+- Old addresses with parameters, such as news.php?id=5, open the right page also when Facebook or an ad adds its own tag to the link. They used to open the home page.
+- On LiteSpeed servers, old addresses ending in / and visits from ads reach the right page after you go live next to your old site.
+- SVG logos are read clearly on dark backgrounds too, and your site name is no longer written twice in the page title.
+- The recipe card and its search engine data appear in every theme. Fractional amounts scale correctly with servings and nutrition values accept decimals.
+- Price history, price alerts, video, gallery and owner notes in product reviews appear in every theme. Prices follow the number format of your site language: 1,299.00 or 1.299,00.
+- In the downloads shop you can cancel an order or mark it refunded, and its download link closes right away. Buyers receive their order number and payment details by email.
+- You can pause and resume a newsletter campaign and resend it to those it did not reach.
+- Orders, form entries, contacts and messages are split into pages, so every older record can be reached.
+- The story player works with a keyboard and a screen reader, and the story strip scrolls on phones in every theme.
+- Affiliate clicks are shown by channel, such as YouTube and Instagram. When you rename a link, its old address keeps working.
+- Google comparisons leave out the days Google has not finished yet, and AdSense earnings show this site only. When data cannot be fetched, the screen says why.
+- Notification permission is asked when the visitor presses a button, not when the page opens. On sites with many subscribers, sending continues where it left off.
+- The Cloudflare screen never lowers a stricter setting of yours, connects sites opened with www, and warns Hostinger users about Google access and running two CDNs. Exception rules are narrower: press "Apply exception rules" once on the Cloudflare screen.
+- LinkedIn posts use a current LinkedIn version, and move on to the next one when a version is retired.
+- Restoring a backup is checked from start to finish: the archive is verified first, the current state is backed up, and your site stays as it is if something goes wrong. Large sites need less memory, and a copy sent to the cloud is verified to have arrived complete.
+- Every version of a post is listed, autosaves no longer delete the versions you saved yourself, and the original of an imported post is kept. Content fixing, year updating and clean-up save the previous version first and leave code samples and shortcodes alone.
+- Phone photos upload the right way up and animated GIFs stay animated. Images uploaded over FTP can be added to the library from the Media screen, and you get a warning when you delete an image that is in use.
+- Redirect chains go straight to the final address, and rules that loop no longer lock a page. Links you have fixed leave the broken link list, and sites that turn away bots are not reported as broken.
+- Reports match the visit numbers in the panel and cover exactly the days you pick. The error log and the settings history hide passwords and keys.
+- The English admin panel was read from start to finish and about 760 texts were rewritten in plain language.
+- The documentation was rewritten for the current admin panel, in English and Turkish. The API reference lists every address and error code.
+- On jekcms.com, the customer portal is easier to use on a phone and follows your device's light or dark theme. Invoices for paid orders read "Paid" and are written in your language, files you attach to a support ticket appear on its page, and we email you before your license or support period ends.
+- Every theme was checked page by page on desktop and phone, in light and dark mode. Text that was hard to read in dark mode is clear, long posts fit the phone screen, and headings, buttons and form fields are named for screen readers.
+
+### Fixed
+- On sites that use a scheduled task on the server, plugins were not loaded: a scheduled post went live, but nothing went out to social media, the newsletter or notifications.
+- Only public posts are announced. Pages, private posts and unlisted posts are not sent to social media, the newsletter, notifications or search engines.
+- When you save a plugin setting, the page your visitors see is refreshed right away.
+- People who unsubscribe no longer receive a waiting campaign, and a deleted subscriber does not block sending. The weekly digest goes out once and in the right language.
+- The contact form and the form builder can be sent with JavaScript turned off. Erasing personal data also removes uploaded files, the spam note no longer shows in notification emails, and replies go to the right address.
+- Editing a quiz no longer affects visitors who are taking it, and quiz attempts do not store IP addresses.
+- Bot visits are left out on every screen, so the dashboard and the statistics show the same number. Turning statistics off really stops the measurement.
+- An A/B test names a winner only when the difference is more than chance. Renaming a variant keeps its counts.
+- In the downloads shop, prices of 1,000 and above stay the same when you save a product again.
+- In the customer list, the buyer count covers paying customers only and each currency has its own total. A contact you delete does not come back.
+- Phrases in square brackets such as [product name] or [FAQ section] stay in your text as written; only product codes that carry a number turn into cards. Shortcodes no longer leak into search descriptions.
+- "Load after consent" follows each visitor's own choice on cached pages too. Pasted ad codes work even when no publisher ID is entered, and ad slots reserve their space so the page does not jump while reading.
+- Each generated image sits in the section it illustrates, and the cover and sharing image you chose are never replaced.
+- On multilingual sites each language shows its own horoscope readings.
+- A short network outage no longer disconnects your social media account, and a dated notice appears before a connection expires.
+- When the Cloudflare token cannot be read, the panel says so and no longer reports actions that did not happen.
+- An installation on your own computer sends nothing to search engines, and a rejected notification is retried at growing intervals.
+- The later pages of the interface texts on the Languages screen open.
+- When you change the site language, researched topics in the old language no longer stay in Content Studio and Trend Content.
+- While the site was working in the background (sending a newsletter, posting to social media, running scheduled jobs), the next page in your panel could wait until that work ended. It opens right away now.
+- When you change the list design on the Post pages screen, the section page takes on the new design completely again. In 3.48.0 parts of the old style stayed.
+- Two-step sign-in works from start to finish: backup codes are shown during setup and accepted on the sign-in screen. Changing your password signs out your other devices, and an issue that could sign you out while you were working in the panel is gone.
+- When you delete a user, the images they uploaded stay in the library. Deleting a comment no longer deletes the replies readers wrote under it.
+- The spam filter judges Turkish comments more accurately, and your blocked words match in upper and lower case. Social accounts show up in the author box again.
+- When you update one field of a post through the API or n8n, the other fields stay as they are and a new title no longer changes the address of the post. Posts that contain an image from another site can be saved through the API again.
+- The duplicate finder no longer flags different posts whose address ends with a number. Automatic internal links work on multilingual sites.
+- Items in the content queue open for editing, and an item that failed can be scheduled again. The image picker and the delete button on the banner screen work.
+- When you export to WordPress or Ghost, private, paid and password-protected posts are not made public. Pending posts and page builder pages are included in the file.
+- A theme or plugin update that turns out broken really returns to the previous version, and a package with a damaged file is not applied at all.
+- Personal data requests export every record, and erase all of them except those the law requires you to keep.
+- Month and year archives list only the posts of that period in every theme, and pages beyond the last one answer "not found" instead of opening empty.
+- Comment settings apply in every theme: when comments are off there is no form, when sign-in is required visitors see a note instead of a form that is refused later, and approved replies appear under their comment.
+- A YouTube or Vimeo address inside a link no longer breaks the rest of the post. Only an address that stands on its own turns into a player.
+- On Turkish sites dates read "24 Aralık 2026" again, and saving the settings screen no longer changes the date format.
+- With reCAPTCHA turned on, the comment, booking, quote and feedback forms could not be sent in some themes; they all work now.
+- During an import, compressed logos no longer stop the process, animated GIFs stay animated and phone photos keep the right way up. Very large photos are kept as they are and no longer skipped.
+- Imported posts, categories and tags with Turkish characters get correct addresses: "Diş Sağlığı" opens at dis-sagligi. A category that already exists with the same name is not created twice.
+- Boxed section titles are readable on dark and coloured areas too, and a new site without posts shows its notice once.
+- Reading time follows the same rule on every screen. Imported Turkish posts showed a longer time than they really take, and a post with no saved time said "0 min read".
+- In the Health and Travel themes the submenu stayed open all the time; it now opens when you point at it. The light strip beside posts in dark mode is gone from Recipes, and the social icons in the Starter footer no longer touch each other.
+- Dark mode colors you pick on the Customize screen now show on the site in the Lifestyle, Personal and Recipes themes. In Crypto and Finance, prices and percentages fit inside their boxes on phones.
+- Home page sections on the Customize screen show only the settings that work in your theme. The title, subtitle and "View all" link of the photo gallery, the button text of the newsletter band and the hero settings in the Affiliate theme now show on the site.
+- On the second and later pages of the home page, posts already shown in the hero no longer appear again.
+- On slow connections, the page no longer jumps while it loads. Every theme was measured on phone and desktop.
+- Cards no longer disappear in Health, Recipes and Travel when you choose the "Title over the image" card layout, and titles stay readable even on a white photo.
+- A very long word in a post title, such as a product code, no longer pushes the page sideways or runs off the phone screen.
+- In the Newspaper theme, crypto prices no longer disappear when the exchange rate service does not answer.
+
+---
+
 ## [3.48.0] - 2026-12-23  ·  _Minor_
 **Seven New Page Elements, 57 New Designs, Editors Without Dead Settings**
 
