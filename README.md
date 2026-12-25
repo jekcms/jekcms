@@ -2,7 +2,7 @@
 
 # jekcms
 
-**A self-hosted CMS for blogs, news and review sites, with SEO and image optimisation in the core.**
+**A self-hosted CMS for business sites, one-page sites, blogs and news sites, with SEO and image optimisation in the core.**
 
 [![Website](https://img.shields.io/badge/site-jekcms.com-2563EB)](https://jekcms.com)
 [![Changelog](https://img.shields.io/badge/changelog-live-059669)](https://jekcms.com/changelog)
@@ -26,7 +26,7 @@ step, so it runs on ordinary shared hosting.
 ## Try it
 
 - Admin panel demo, no signup: **https://demo-en.jekcms.com/admin/**
-- Themes, each one a live demo: **https://jekcms.com/demos**
+- Ready-made sites and themes, each one a live demo: **https://jekcms.com/demos**
 - Free edition and pricing: **https://jekcms.com/pricing**
 - Documentation: **https://jekcms.com/docs**
 
@@ -38,13 +38,16 @@ step, so it runs on ordinary shared hosting.
   full-page cache, critical CSS
 - **Publishing:** modern editor, revisions, scheduling, editorial approval and
   a check that runs before a post goes live
-- **Migration:** WordPress import for posts, pages, media and comments
+- **Migration:** moves an existing site into jekcms. WordPress sites move in
+  every edition; sites built with HTML, PHP and other systems move with a paid
+  licence
 - **Security:** two-factor sign-in, security center, daily backups with
   restore, signed updates that roll back by themselves if the site starts
   returning server errors
 - **Integration:** REST API and outgoing webhooks
-- **Themes:** 15 ready-made themes (news, finance, tech, travel, recipes and
-  more), adjustable from the admin panel
+- **Ready-made sites:** 60 business sites, 35 one-page sites and 15 blog and
+  news themes, edited in a page builder with 122 section types
+- **Languages:** publish the same site in more than one language (paid licences)
 
 Paid licences add modules such as newsletter, web push, form builder, digital
 downloads and a social publisher. The full list is on
@@ -61,8 +64,9 @@ wizard in the browser.
 
 ## Licensing
 
-- **Free edition:** one site, no time limit, three themes, all updates. Keeps
-  a "Powered by jekcms" line; documentation instead of support.
+- **Free edition:** one site, no time limit, one business site, one one-page
+  site, three themes, 33 page builder sections, all updates. Keeps a "Powered
+  by jekcms" line; documentation instead of support.
 - **Paid licences** are yearly and never renew automatically. If a licence
   lapses, the site keeps running on the free edition.
 
