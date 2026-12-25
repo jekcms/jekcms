@@ -8,6 +8,18 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.48.2] - 2026-12-25  ·  _Patch_
+**Pricing and Feature Pages Rewritten, Clear Rules for Moving a Site**
+
+### Improved
+- The pricing page now starts with what you get today: 60 ready-made business sites, 35 one-page sites, 15 blog and news themes and a page builder with 122 section types. The comparison table and the plan cards follow the same order.
+- The features page opens with ready-made sites and design. The home, about, demo, help and WordPress comparison pages, the checkout and the customer portal describe the same packages with the same numbers.
+- Move my site works with WordPress sites in the free edition. Sites built with HTML, PHP and other systems are moved with a paid plan, and the screen says so before you start.
+- If you installed the paid package but have not entered your licence key yet, Move my site asks for the key and brings you back to the same screen once it is accepted.
+- When the free package is uploaded next to a site that is not built with WordPress, the installer explains what is included and links to the plans before anything is installed.
+
+---
+
 ## [3.48.1] - 2026-12-25  ·  _Patch_
 **Plugins, Themes, Backups and Tools Checked One by One**
 
