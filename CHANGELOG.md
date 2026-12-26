@@ -8,6 +8,30 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.51.0] - 2026-12-26  ·  _Minor_
+**Richer Pages for Imported Sites**
+
+### Added
+- Site design has a new dark section tone: In the text colour. Dark sections take the shade of your text colour instead of your brand colour, which suits companies with a red, orange or yellow brand.
+- Image effect has a new choice for shops and manufacturers: Product tile. The white background of a product photo disappears into a light tile and the product is shown whole, never cut.
+
+### Improved
+- Automatic Site Import builds much richer pages. The sections of each page are picked one by one from more than 200 designs in the page builder: tabs for services, a timeline for the company history, a table for technical details, a photo stage for finished work. The choice follows your trade: a kindergarten gets warm colours and photo cards, a machine supplier gets product tiles and tables.
+- Before you see an imported site, the service looks at every finished page the way a visitor would. It replaces sections that do not suit the company, repeat each other or say nothing, and has the changed pages written again.
+- Every section of an imported site is an ordinary page builder section. You can change its text, photo and colour, swap its design, move it or delete it.
+- A photo goes only where its size allows: small photos are shown in small frames and are never stretched across the page. Product photos on a white background stand whole in a light tile.
+- An imported contact page always has a form, and a map when your old site gives an address.
+
+### Fixed
+- When a Turkish site is moved into an English installation, or the other way round, the form, the cookie notice and the footer now speak the language of the moved site. Undoing the move brings back the previous language.
+- A calendar or date picker icon at the top of the old site is no longer taken for the logo.
+- A square logo with a long company name no longer pushes the menu button off the screen on phones.
+- When a phone field holds two numbers, tapping it on a phone now calls the first one.
+- On a site with a second language, a moved site no longer gets sample pages in that language, and short addresses such as /hakkimizda open your own page.
+- On a business or one-page site without an About page, the /about address no longer shows a ready-made introduction written for blogs.
+
+---
+
 ## [3.50.0] - 2026-12-26  ·  _Minor_
 **Automatic Site Import Designs Your New Site**
 
