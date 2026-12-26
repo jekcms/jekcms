@@ -8,6 +8,36 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.49.1] - 2026-12-26  ·  _Patch_
+**Move My Site: Step Photos, Customer Reviews and Hidden Sites**
+
+### Fixed
+- When the steps on your old page have photos (measuring, drawing, delivery), the photos are kept. Steps without photos no longer show their number twice.
+- Customer quotes with a name below or after them are placed in the reviews section of your design. A company name in the same box is shown next to the person, not inside the quote.
+- On question and answer pages, a question with a short answer (Yes, two years.) is no longer joined to the answer above it.
+- Some sites keep one copy of a section for phones and another for computers. Such sections now arrive once. Consent texts that open in a small window are no longer added to the end of every page.
+- Text in tabs is moved with the name of each tab above it. Stars and dates in Google reviews are kept apart from the words of the customer, and years in a company history are no longer shown as counters.
+- If your whole old site was hidden from search engines, its pages are no longer left as drafts. All of them are published, your menu is complete, and the screen tells you so before you publish.
+- If your old site has no logo, the preview shows the logo you already use, just like the published site. White logos are readable in the preview too.
+- Shortened titles and summaries no longer break the last letter in languages such as Russian and Portuguese.
+- Catalogues and videos up to 100 MB are now copied to your new site (the limit was 25 MB). If the old server is slow, a large file continues from where it stopped.
+- If the old server keeps one part of the site closed to visits like ours, the rest of the site is read first and the move no longer waits for hours. The pages that could not be read are listed for you.
+- The check screen no longer warns you about your own email address, a logo that is already missing on the old site, or the filter buttons above a project list.
+- A menu item such as More that only repeats the rest of your old menu is no longer copied. Sample addresses left over from a site template (filler@godaddy.com) are not taken as your email.
+- Titles, boxes and buttons that visitors click on your old site keep their links. Project photos arrive with their names, and every PDF in a catalogue list comes with its own download link.
+- Links inside the answers on a question page are kept as a button under the answer. Long lists of links, such as districts or categories, stay as clickable lists.
+- Sites made with Google Sites arrive with all their photos, and their social media links are recognised. Google's own buttons at the bottom of the page are left out.
+- A photo that stands above its heading on the old page, such as a hotel room or a product, stays with its own heading. Before, photos could slip to the heading above.
+- Logos and product photos with a white background are shown whole in cards, with nothing cut off. You can choose the same setting, Whole, under Image ratio in the page builder.
+- A small heading with nothing under it becomes the label above the next section instead of a section of its own. Monthly archives, chat bubbles and language pick boxes of the old site are not copied as content.
+- Parts that repeat on every page of the old site, such as a contact form or link list at the bottom, no longer appear in the middle of your new pages. Your home page keeps its sections and your contact page keeps its form.
+- Button names, form messages (Your message has been sent), filters and page numbers that belong to the old design are no longer copied as text. They are listed in the report, so nothing disappears without you seeing it.
+- Page names are short: the company name and keywords that some sites add to every title stay in the search title and are left out of the page name.
+- Boxes with long texts and few photos are placed as normal sections, so no empty coloured panels are left. Decorative shapes and small icons are no longer enlarged as if they were photos.
+- After you undo a move, no copy of the old logo is left in your files.
+
+---
+
 ## [3.49.0] - 2026-12-26  ·  _Minor_
 **Automatic Site Import: Your Business Site Moves Into the Design You Choose**
 
