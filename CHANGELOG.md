@@ -8,6 +8,38 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.49.0] - 2026-12-26  ·  _Minor_
+**Automatic Site Import: Your Business Site Moves Into the Design You Choose**
+
+### Added
+- Automatic Site Import is a new step in Move my site for business and landing sites. It works out what every section of your old pages is (services, team, prices, questions, gallery, contact) and places it in the matching section of the design you choose. Your words, photos and links stay as they are.
+- You can try it on three of your own pages for free and see the result before you decide. For the whole site you pay 20 dollars once; it works with the Professional plan and above. If you leave the page, the import continues from where it stopped when you come back.
+- An AI service recognises the sections. It only receives a list of them, with the headings and the first words of the texts, and only after you approve it. Your company name, phone numbers and email addresses are hidden first.
+
+### Improved
+- Before this release, Move my site was tested with the pages of nearly seventy business sites in a closed test environment. The pages it reads are cleaner. Side menus, breadcrumbs, share buttons, page counters and repeated sections no longer end up in your content.
+- Blog posts bring only the article. Side columns, author boxes, comments and related posts stay out, and the tags under a post become its tags in jekcms.
+- Step-by-step quote forms arrive as one form, with the field names your visitors see on the page.
+- Buttons with a preselected choice, such as a quote link for one package, open the page on your new site instead of the old one.
+- Numbers such as 24/7, project counts and years go into a number section. Long contract clauses become readable text instead of small boxes.
+- The check screen no longer asks you to look at text that was left out on purpose, and form fields that could not be added are listed in one line.
+- If the old site answers slowly or the connection drops, the move waits and tries again by itself, then goes on from where it stopped.
+- After you publish, the new site is checked automatically: every page is opened, the images and your old addresses are tried, and the result stays on the screen.
+- Old menus are found on many more kinds of sites. If a menu cannot be read, one is built from the pages you moved, so the sample menu of the design never stays on your site.
+- When the old site shows a small copy of a photo, the larger original is taken if it exists. Images that are really small stay at their own size instead of turning blurry.
+- Product and project grids arrive with every item, up to 48 cards in one section, and cards with longer texts grow instead of cutting the text.
+- Long forms such as job applications are set up with all their fields.
+- Headings no longer split a long word in the middle, on phones, next to a photo or in a narrow card.
+
+### Fixed
+- A 24/7 figure on the old site was dropped as if it were a slide counter. It is moved now.
+- Empty call to action boxes are no longer drawn in five footer designs.
+- A logo drawn in white for a dark header gets a dark copy for light designs, and the empty space around logos is trimmed so they are no longer tiny. White partner logos stand on a dark band.
+- Notes about parts that could not be moved are now shown only to you, never to your visitors.
+- A video without a cover shows its first frame instead of a black box, and the cover of a YouTube video no longer appears broken on the first visit.
+
+---
+
 ## [3.48.2] - 2026-12-25  ·  _Patch_
 **Pricing and Feature Pages Rewritten, Clear Rules for Moving a Site**
 
