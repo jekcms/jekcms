@@ -8,6 +8,29 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.50.0] - 2026-12-26  ·  _Minor_
+**Automatic Site Import Designs Your New Site**
+
+### Added
+- Automatic Site Import now designs your new site. It reads all the text and photos of your old business site, works out what your company does, plans the pages again and writes and designs each page from your own information. Before, it only placed the old text in a ready design.
+- Weak or repeated pages are joined, missing pages such as contact are added, and every old address is forwarded to the page that took over its content.
+- The new site uses one of 60 designs and your company colour. Headings, menu, buttons, search titles and descriptions are written for your visitors in the language of your site.
+- No new facts are added. Every figure on a page is compared with your old site, and a sentence with a figure that is not found there is left out.
+- Header settings have a new option: a white background behind the logo, so a coloured logo stays readable on a dark or brand-coloured bar.
+
+### Improved
+- Fonts of a new design are downloaded while the design is being installed. The first visitor no longer sees the pages in a plain system font.
+- The Whole setting under Image ratio works in galleries, team photos and image elements too. The box takes the shape of your pictures, so certificates and wide machines are shown large and uncut.
+- Statistics with five or six long numbers are laid out three in a row, and text on poster slides is easier to read over bright photos.
+- The breadcrumb shows the name of the page instead of its long heading.
+
+### Fixed
+- The logo of the agency that built your old site, or the logo of a business partner, is no longer taken as your own logo.
+- The free trial button showed an unreadable page count on some sites.
+- Two visitors opening a new site at the same moment could see it without its fonts for five minutes.
+
+---
+
 ## [3.49.1] - 2026-12-26  ·  _Patch_
 **Move My Site: Step Photos, Customer Reviews and Hidden Sites**
 
@@ -43,7 +66,7 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ### Added
 - Automatic Site Import is a new step in Move my site for business and landing sites. It works out what every section of your old pages is (services, team, prices, questions, gallery, contact) and places it in the matching section of the design you choose. Your words, photos and links stay as they are.
-- You can try it on three of your own pages for free and see the result before you decide. For the whole site you pay 20 dollars once; it works with the Professional plan and above. If you leave the page, the import continues from where it stopped when you come back.
+- You can try it on three of your own pages for free and see the result before you decide. For the whole site you pay once; it works with the Professional plan and above. If you leave the page, the import continues from where it stopped when you come back.
 - An AI service recognises the sections. It only receives a list of them, with the headings and the first words of the texts, and only after you approve it. Your company name, phone numbers and email addresses are hidden first.
 
 ### Improved
