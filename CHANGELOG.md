@@ -8,6 +8,23 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.52.0] - 2026-12-27  ·  _Minor_
+**Better Openings for Every Site**
+
+### Added
+- Hero slider has a new design: Photo melting into the page. The text stands on the page itself and the photo fades into the background beside it, so nothing is written over the picture. The photo can sit on the right or on the left, and a product on a white background can be shown whole.
+
+### Improved
+- In hero sliders and photo heroes, the dark box behind the text is gone. The photo is darkened softly and only where the text stands, and only as much as that photo needs: a dark photo stays almost untouched, a bright one gets enough shade for the text to stay readable.
+- Automatic Site Import now tries several opening designs with your own photos and texts, looks at each one drawn on the page and keeps the best. Slides that repeat each other or show a photo that says little about the company are left out.
+- When an old site shows its photos through a resizing script, the import now fetches the original photo instead of the small copy, so large areas stay sharp.
+- On an imported site the header, the pages and the footer now share the same background tone.
+
+### Fixed
+- If a photo on the old site was replaced with a larger one between two imports, the new site could keep showing the small copy from the browser cache. The new photo is now always shown.
+
+---
+
 ## [3.51.0] - 2026-12-26  ·  _Minor_
 **Richer Pages for Imported Sites**
 
