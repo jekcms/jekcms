@@ -8,6 +8,44 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.53.0] - 2026-12-30  ·  _Minor_
+**Automatic Site Import in Every Paid Licence**
+
+### Added
+- Automatic Site Import is now part of every paid licence, at the same prices: 1 site on Personal, 3 on Standard, 10 on Professional. It is no longer sold separately.
+- Setup starts with one question: a new site or your existing one? If you have a site, type its address and your licence key. Reading, design and preparation follow one after the other, and nothing goes live before you approve it.
+- Sites that could not be read before can now be moved: sites whose hosting turns visitors from your server away, and sites drawn in the browser such as Wix and Squarespace. They are opened and read through jekcms.com.
+- 21 new ready-made business sites: solar energy, CNC machining, commercial kitchens, filling machines, container buildings, home renovation, building retrofit, building supplies, bungalows, serviced apartments, hostel, villa rental, children's dentist, family counsellor, special education, forest school, exam prep courses, professional chamber, yoga studio, art gallery and congress organiser. Each has its own pages, texts in two languages and photos.
+- New section: Product catalogue. Visitors filter your products, compare them and collect the ones they want in a list that reaches you by WhatsApp, email or the form. The same list can be switched on in price lists and menus.
+- New section: Sample quote. It shows what your quote looks like and works out the subtotal, discount and VAT itself.
+- New section: Organisation chart, for people, departments or the companies of a group.
+- Contact and quote forms can take files, such as a drawing or a CV, and can ask for suitable times on a weekly grid. The careers section has an application form.
+- Seasonal prices for hotels, holiday flats and villas: a price table with a calendar, and a booking request that adds up the nights by season.
+- A contact button for the corner of every page: WhatsApp, phone, email and directions, up to four people with their own numbers, or a card that shows whether you are open. If your old site had a WhatsApp button in the corner, the import switches this on with the same number.
+- 40 new section designs, among them a day and night photo hero, a headline standing behind the building, a map of service areas, measurement drawings, a product shelf, a film strip slider, today's programme on a time line and a suitability table.
+- Two new menu designs: a bar that grows downwards, and a small preview of the page when you point at a link.
+
+### Improved
+- Imported sites can use every new section, and the service knows which one suits which trade.
+- In photo sliders the next slide no longer shows through while the photos change, and the remaining time fills the frame of the small picture.
+- Photos cropped upright on a phone are loaded in the right size and stay sharp.
+- Seven more fonts to choose from, among them Hanken Grotesk, Bricolage Grotesque, Epilogue and Barlow Condensed.
+- An old site that answers both with and without www is read as one site, so its photos are taken once and its repeated side menus stay out of the pages.
+- Products listed in a table on the old site keep their photos and their PDF sheets, each next to its own product.
+- If your old site was hacked and filled with gambling or fake pill pages, those pages are recognised and left out of the new site, and the report tells you about them.
+- A one-page site gets a full menu that leads to its sections.
+- A logo with white lettering drawn for a dark background is left as it is on dark headers and gets a readable copy for light ones.
+- The header with the huge site name can show the name on the home page only, and the masthead layout can hide today's date.
+- A company with several locations gets all of them in the footer, each with its own address and phone. A job application form on the old site stays a form.
+- Logos that an old site draws from its style sheet are found too, and the menu that was open on the old site stays open on the new one.
+- New choices: a country road drawing for the map, column names in the timeline chart, morning, afternoon and evening rows in the timetable, a price per person in the booking calendar.
+- On phones the dark appearance switch sits in the menu instead of covering the page.
+- When several phone numbers share one line, each becomes its own link, and a fax number is no longer dialled. A page with its own contact form does not show the footer form as well.
+- In an English panel the ready-made sites and page templates show English preview pictures.
+- Small texts on coloured boxes and on photos are easier to read.
+
+---
+
 ## [3.52.0] - 2026-12-27  ·  _Minor_
 **Better Openings for Every Site**
 
