@@ -8,6 +8,20 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.53.4] - 2026-12-30  ·  _Patch_
+**Growing Sites Stay Fast and Tidy**
+
+### Added
+- You can set how much space automatic backups may use, under Backups, Schedule. It starts at 5 GB and the oldest automatic backups are removed first. Backups you take yourself and the newest automatic backup are always kept.
+
+### Improved
+- Sites with thousands of posts open faster. On a test site with 11,000 posts and one million recorded visits, the home page took 3.2 seconds to build and now takes 0.3.
+- The dashboard, visitor statistics, earnings, reports and SEO screens open much faster on busy sites. Finished days are counted once and kept, and only today is counted again. The numbers are the same as before.
+- Daily maintenance now also removes stale copies in the page cache, sessions of visitors who never signed in, leftovers of unfinished updates and uploads, and old log files.
+- Records of missing pages, page speed, ad clicks and search engine visits no longer grow without a limit. Your posts, pictures and comments are never part of this cleanup.
+
+---
+
 ## [3.53.3] - 2026-12-30  ·  _Patch_
 **Your Pages Stay Whole When the Licence Ends**
 
