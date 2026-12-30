@@ -8,6 +8,31 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.53.1] - 2026-12-30  ·  _Patch_
+**Moving Your Site Starts in Setup**
+
+### Added
+- Setup now has its own choice for people who already have a site: Move my existing site. The wizard skips the design questions, and the first time you sign in the Move my site screen is waiting for you.
+- Unread form messages and job applications appear in the bell and on the dashboard. One click opens the message, and an opened message counts as read.
+- If the import left out pages because they looked like gambling or fake pill pages and they are yours, a button takes them back.
+
+### Improved
+- Automatic Site Import gives the site back to your licence when a design cannot be finished, when you cancel, or when you typed the wrong address. If you cancel, the work stops at once.
+- Large sites whose hosting blocks automatic visits are read further in one day.
+- New posts and drafts have two clear buttons, Publish and Save draft, and the message after saving says whether visitors can see the post.
+- The page builder works on a phone: Publish, Save and Undo stay on the screen, and the rest is in one menu.
+- When you change the site colour or pick a palette, the buttons in the header and footer and the small accent texts follow. A colour you gave the header or footer yourself stays.
+- A section added from the library takes the colours and fonts of your site, and its form writes the page name as the subject.
+- The Install button of ready-made sites is always in view, on small laptops and phones too. In an English setup their pictures are English.
+- When you undo a ready-made site, its sample photos leave the media library. Your own uploads are not touched.
+- Customize and the footer screen are easier to use on a phone, and the panel asks its questions in its own window instead of the browser's.
+- New customers who confirm their email address go straight to the payment page of the plan they picked.
+
+### Security
+- Files that visitors send with a form can only be downloaded from the panel on every type of server. On some Apache servers this protection was missing.
+
+---
+
 ## [3.53.0] - 2026-12-30  ·  _Minor_
 **Automatic Site Import in Every Paid Licence**
 
@@ -16,7 +41,7 @@ _`php tools/gen-changelog-md.php` and commit._
 - Setup starts with one question: a new site or your existing one? If you have a site, type its address and your licence key. Reading, design and preparation follow one after the other, and nothing goes live before you approve it.
 - Sites that could not be read before can now be moved: sites whose hosting turns visitors from your server away, and sites drawn in the browser such as Wix and Squarespace. They are opened and read through jekcms.com.
 - 21 new ready-made business sites: solar energy, CNC machining, commercial kitchens, filling machines, container buildings, home renovation, building retrofit, building supplies, bungalows, serviced apartments, hostel, villa rental, children's dentist, family counsellor, special education, forest school, exam prep courses, professional chamber, yoga studio, art gallery and congress organiser. Each has its own pages, texts in two languages and photos.
-- New section: Product catalogue. Visitors filter your products, compare them and collect the ones they want in a list that reaches you by WhatsApp, email or the form. The same list can be switched on in price lists and menus.
+- New section: Filterable product catalogue. Visitors filter your products, compare them and collect the ones they want in a list that reaches you by WhatsApp, email or the form. The same list can be switched on in price lists and menus.
 - New section: Sample quote. It shows what your quote looks like and works out the subtotal, discount and VAT itself.
 - New section: Organisation chart, for people, departments or the companies of a group.
 - Contact and quote forms can take files, such as a drawing or a CV, and can ask for suitable times on a weekly grid. The careers section has an application form.
