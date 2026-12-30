@@ -8,6 +8,21 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.53.3] - 2026-12-30  ·  _Patch_
+**Your Pages Stay Whole When the Licence Ends**
+
+### Improved
+- When your licence ends, the forms, product boxes, recipe cards and quizzes already on your pages stay and keep working. Adding new ones and editing the existing ones waits until you renew.
+- You can still read, download and delete the answers sent to your forms after the licence ends.
+- Signing up to jekcms.com asks you to accept the terms on every path, including Google, and explains separately which data is processed and why. An account whose email is never confirmed is deleted after 30 days.
+- The licence agreement is now version 3.2 and explains what stays open after the licence ends. The panel asks you to accept it once.
+
+### Security
+- Two old editor libraries that no screen used any more have been removed from the package. They are deleted from your site by the daily maintenance after the update.
+- A form with a submission limit no longer takes more than its limit when many visitors send it at the same moment.
+
+---
+
 ## [3.53.2] - 2026-12-30  ·  _Patch_
 **Clearer Licence Dates, Stronger Privacy**
 
