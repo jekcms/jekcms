@@ -8,6 +8,32 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.53.2] - 2026-12-30  ·  _Patch_
+**Clearer Licence Dates, Stronger Privacy**
+
+### Added
+- Starting 30 days before your licence ends, the dashboard shows the end date, what will be switched off and a renewal link.
+- Job application forms and forms with file upload show their own privacy note. If you like, the application record is deleted together with its file when the storage period ends; this setting is off by default.
+- Accounts opened with Google can be deleted from the customer panel too; you confirm it with a link sent to your email.
+
+### Improved
+- After you renew your licence, one press on Refresh from server brings your plugins and other rights back at once.
+- Reminder emails arrive 30, 15, 7 and 1 days before the licence ends, on the day itself and 14 days after, and they list what will be switched off.
+- If you have more than one licence, the renewal link extends the licence it was opened for.
+- You can open support tickets about payment and licensing even after your licence has ended.
+- The support promise is the same text everywhere: first reply within 2 business days, with what is included and what is not.
+- The Automatic Site Import consent says which service and which country your texts and photos go to, and what is hidden first.
+- The legal page generator now covers job applications, files sent with forms and storage periods. Generate your legal pages again to get the new text.
+- People who only sent a file or a job application are no longer added to the Audience list. Anyone you wrote a note or a tag for stays.
+- The personal data requests screen lists the files a person uploaded, with download links. IP addresses on old form messages are deleted when the storage period ends.
+- When you delete your jekcms.com account, your name and email are also removed from licence, support and download records.
+- The post editor has an updated library and checks pasted content more strictly.
+- The HTTPS requirement covers only the address of your site and no longer extends to its subdomains.
+- The Affiliate theme loads its animation library from your own site.
+- The licence agreement is now version 3.1; the admin panel asks you to accept it once.
+
+---
+
 ## [3.53.1] - 2026-12-30  ·  _Patch_
 **Moving Your Site Starts in Setup**
 
