@@ -8,6 +8,33 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.54.0] - 2026-12-31  ·  _Minor_
+**Every Ready Design Raised to the Same Standard**
+
+### Added
+- You can choose the two light background colours used by your page sections, under Site design in the page builder.
+- The day and night opening can also show the old and new state of the same place, with the sun and moon turned off.
+- Photos that sit at the edge of the screen in an opening now follow the focus point you choose.
+
+### Improved
+- 58 ready sites and 35 page templates have been reworked: calmer section backgrounds, colours that suit the trade, new openings and photos, and the same care on every inner page. Sites you have already installed keep their own content and colours.
+- The Lifestyle theme has been rebuilt from the home page to the page shown for missing addresses.
+- All 16 blog themes were checked page by page. Quotes, author boxes, related posts, footers and missing page screens now look right even without a photo, on phones and in dark mode.
+- Starter and Travel now open with their own colours on new sites. A site that already uses one of them keeps its current colours, and you can choose the new ones under Customise.
+- In dark mode, labels, prices and links in page sections are easier to read on every site.
+
+### Fixed
+- When your mail server turns an email away for a moment, it is now tried once more instead of being given up at once.
+- A photo that was only partly downloaded is no longer saved or shown. It is downloaded again.
+- When a ready design is installed over a busy connection, the opening photo no longer stays empty. Missing photos are requested again during setup.
+- The photo shape you choose for an opening, such as an arch or a circle, now applies even when the site has its own corner setting.
+- On sites with a long menu, posts no longer shift while the page is opening.
+- In the Affiliate theme, the main heading and the search box now appear for visitors who have turned off motion on their device.
+- In narrow columns, prices no longer run outside their box.
+- The heading font you choose now also applies to the heading of the comments section.
+
+---
+
 ## [3.53.4] - 2026-12-30  ·  _Patch_
 **Growing Sites Stay Fast and Tidy**
 
