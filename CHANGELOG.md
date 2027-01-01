@@ -8,6 +8,42 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.54.3] - 2027-01-01  ·  _Patch_
+**One-Page Sites: Steady Header, Readable Colors**
+
+### Fixed
+- On one-page sites, the contact and legal pages now and then opened with the theme's own header instead of the home page's. They now always use the header and footer of the home page.
+- With a bright site color such as yellow or light green, links in articles and legal pages were hard to read. They now use a darker tone of the same color. A link color you picked yourself does not change.
+- The send button of the contact form takes the site color with every color.
+- New sites set up with a white design show the boxes on contact and legal pages in light gray. They used to blend into the page.
+
+---
+
+## [3.54.2] - 2027-01-01  ·  _Patch_
+**AI Models Renewed, OpenAI Voices Keep Working**
+
+### Improved
+- OpenAI closes its old voice models on January 6. Posts read aloud with OpenAI now use its new model. jekcms compares the recording with your text and does not save one that changes or skips words. The voices fable, nova and onyx are no longer available; ballad, cedar and marin are new.
+- Claude now starts with Sonnet 5.6, and Opus 5.6 is in the list. Gemini Helium can be chosen for writing.
+
+### Fixed
+- Competitor research with Google Search works again on a free Gemini key.
+- Models that NVIDIA, Groq, Together and OpenRouter have withdrawn are out of the lists. If your site uses one of them, it moves to a current model by itself.
+
+---
+
+## [3.54.1] - 2027-01-01  ·  _Patch_
+**One-Page Sites Look the Same on Every Page**
+
+### Improved
+- On a one-page site, the contact, legal, search and not-found pages can now use the header and footer of the home page, and menu links lead back to the right section. It is on for newly added one-page designs. On a site you already have, turn it on in the page builder under Page frame.
+
+### Fixed
+- The send button of the contact form now takes your site's colour even when that colour is bright. It used to turn dark blue.
+- When a ready-made logo changes with an update, visitors see the new one right away instead of the old copy kept by their browser.
+
+---
+
 ## [3.54.0] - 2026-12-31  ·  _Minor_
 **Every Ready Design Raised to the Same Standard**
 
@@ -32,6 +68,8 @@ _`php tools/gen-changelog-md.php` and commit._
 - In the Affiliate theme, the main heading and the search box now appear for visitors who have turned off motion on their device.
 - In narrow columns, prices no longer run outside their box.
 - The heading font you choose now also applies to the heading of the comments section.
+- On phones, wide logos and longer site names now fit the header instead of being cut off, and the name no longer appears twice in the footer next to a logo that already contains it.
+- On sites with many menu items, the More button now lines up with the other links.
 
 ---
 
