@@ -8,6 +8,20 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.54.4] - 2027-01-01  ·  _Patch_
+**Security Update: Stricter Check of Author Content**
+
+### Fixed
+- Text that an author writes between angle brackets, such as a placeholder in a command, stays visible in the article. It used to disappear.
+- Theme cards in the site setup wizard show what each theme looks like on a real site. Eight of them showed a grey draft. Theme previews in the panel and on jekcms.com are retaken with the current designs.
+
+### Security
+- On sites with several writers, a user with the Author role could hide code in an article that ran in the browser of an administrator who opened it. The filter that checks author content, imports and API posts has been rewritten and now reads every tag the way a browser does. Updating is recommended for every site where people you do not fully trust can write.
+- In the content queue and the media library, a title or file address containing a quotation mark can no longer be used to run code.
+- Article summaries in the RSS feed are sent as plain text, so tags typed into a summary do not open in feed readers.
+
+---
+
 ## [3.54.3] - 2027-01-01  ·  _Patch_
 **One-Page Sites: Steady Header, Readable Colors**
 
