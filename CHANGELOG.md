@@ -8,6 +8,20 @@ _`php tools/gen-changelog-md.php` and commit._
 
 ---
 
+## [3.54.5] - 2027-01-01  ·  _Patch_
+**Security Update: Image and Link Shorthand in Articles**
+
+### Fixed
+- A page whose address matched a folder of the site, such as /classes, /tools or /data, answered "403 Forbidden". New pages and posts now get an address that opens, for example /tools-1. If you already have such a page, change its address once in the editor.
+- The Classes page of the yoga studio site opens in English. Its address is now /yoga-classes.
+- The free one-page site comes with a header menu that leads to its sections. The menu used to stay empty.
+- Panel screens stay still while they open. In the article editor the title used to jump, and on the import page the tabs wrapped onto a second line.
+
+### Security
+- Completes the 3.54.4 update. A user with the Author role could still hide code in an article by nesting the text shorthand for images and links. The shorthand can no longer produce anything but a plain image or link, and articles already saved are covered too. Updating is recommended for every site where people you do not fully trust can write, also if you installed 3.54.4.
+
+---
+
 ## [3.54.4] - 2027-01-01  ·  _Patch_
 **Security Update: Stricter Check of Author Content**
 
